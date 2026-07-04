@@ -1,36 +1,25 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js + Zustand Todo App (Learning Playground) 🚀
 
-## Getting Started
+This is a **mini educational project** built exclusively to explore, test, and demonstrate global state management using **Zustand** within a **Next.js** and **TypeScript** environment.
 
-First, run the development server:
+> 💡 **Note:** This is a lightweight "proof-of-concept" / playground project meant to showcase state management mechanics, separate from my production-ready and complex applications.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Tech Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Framework:** Next.js
+- **State Management:** Zustand
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🧠 What I Focused On (Zustand Features)
 
-To learn more about Next.js, take a look at the following resources:
+Instead of overcomplicating the UI, the main goal was to implement clean and efficient state handling:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Global Store:** Created a fully typed custom hook (`useTodoStore`) handling all CRUD actions.
+- **State Persistence:** Integrated Zustand's `persist` middleware to automatically sync the state with `localStorage` (handling Next.js SSR hydration properly).
+- **Immutability:** Followed immutable state update patterns using the spread operator (`...`) and non-mutating array methods like `.map()` and `.filter()`.
+- **TypeScript Integration:** Strict typing for the state structure, action payloads, and store creator hooks.
